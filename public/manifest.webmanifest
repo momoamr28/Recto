@@ -1,0 +1,2 @@
+{ "name": "Recto", "short_name": "Recto", "start_url": "/", "display": "standalone", "background_color": "#DCE8E0", "theme_color": "#0B5D43",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
